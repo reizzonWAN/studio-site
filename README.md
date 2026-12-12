@@ -8,9 +8,10 @@ Plain HTML and CSS, no build step, no JavaScript on the main page, no web fonts.
 ## Layout
 
 ```
-index.html            the hub: header, hero, one <li class="card"> per app, footer
+index.html            the hub: header, hero, one section per phone app or game, web app cards, contact, footer
 assets/css/site.css   all styles (light and dark tokens at the top)
 assets/icons/         app icons (square; shown at 56 px) and the studio favicon
+assets/img/           app screenshots (WebP, sample data only)
 404.html              not-found page (Caddy serves it for any missing path)
 robots.txt, sitemap.xml
 scripts/deploy.sh     publishes the committed site to /opt/sites/studio-site on the server
@@ -23,12 +24,15 @@ match `PAGES` in `dental-webpage/backend/app/site.py`.
 ## Add or update an app
 
 1. Add its icon to `assets/icons/` (square, at least 112 px).
-2. Copy a `<li>` card in `index.html`. Status classes: `status-live`, `status-dev` (In development), `status-soon`
-   (Coming soon). Give the card `is-link` and a `card-link` on the name when it has a main link (the whole card
-   becomes clickable); secondary links such as store badges or Privacy and Terms go in `.links`.
-3. When an app goes live in a store, change its status and add the store links.
+2. **Phone app or game:** copy a `<section class="stage …">` in `index.html` and give it its own colour class in
+   `site.css`. Portrait screens go in `.pair` with `.phone` frames (480 px wide WebP); landscape screens go in
+   `.screens` (960 px wide WebP). **Web app:** copy an `<a class="feature">` card (add `flip` on every
+   other one) with a 1200×750 WebP screenshot from sample data, or an `<a class="web">` row if there is none.
+3. Set the status in the `.pill` (Live on Google Play, Closed testing, Coming soon). When an app goes live, add its
+   store link. When Ludo leaves closed testing, replace the `.access` block with a store button.
 4. Add the app's name to the meta description in `<head>`.
-5. Commit, push, and deploy (below).
+5. After changing `site.css`, bump the `?v=` on its link in `index.html` and `404.html`.
+6. Commit, push, and deploy (below).
 
 ## Preview locally
 
