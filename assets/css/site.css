@@ -132,6 +132,10 @@ a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
 .browser img { width: 100%; }
 .dots { display: block; width: 9px; height: 9px; margin: 12px 40px 9px 12px; border-radius: 50%; background: #d5d7dc; box-shadow: 15px 0 #d5d7dc, 30px 0 #d5d7dc; }
 /* Every other card puts its screen on the left. */
+.feature .shots { position: relative; display: block; align-self: end; padding-left: 96px; }
+.feature .shots .browser { display: block; }
+.feature .phone.over { position: absolute; left: 0; bottom: -64px; width: 150px; padding: 5px; border-radius: 26px; }
+.feature .phone.over img { border-radius: 21px; }
 .feature.flip { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); padding: 36px 36px 0 0; }
 .feature.flip .copy { padding-top: 0; }
 .feature.flip .browser { order: -1; border-width: 1px 1px 0 0; border-radius: 0 14px 0 0; }
@@ -182,6 +186,9 @@ a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
   .steps .btn { justify-self: stretch; text-align: center; }
   .feature, .feature.flip { grid-template-columns: minmax(0, 1fr); padding: 24px 0 0 24px; }
   .feature .copy { padding: 0 24px 0 0; }
+  .feature .shots { padding-left: 64px; }
+  .feature .phone.over { width: 104px; bottom: -40px; padding: 4px; border-radius: 20px; }
+  .feature .phone.over img { border-radius: 16px; }
   .feature.flip .browser { order: 0; border-width: 1px 0 0 1px; border-radius: 14px 0 0 0; }
   .web { grid-template-columns: minmax(0, 1fr); gap: 10px; padding: 24px; }
   .web .icon, .web .desc, .web .foot { grid-area: auto; }
