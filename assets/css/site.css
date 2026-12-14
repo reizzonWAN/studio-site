@@ -122,7 +122,7 @@ a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
   --pill: #ffc53d; --pill-text: #251a02; --ring: #ffc53d;
 }
 .stage.nomnom { grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); }
-.ludo .fan { --side: 170px; --mid: 190px; --shift: 128px; align-self: center; height: 450px; }
+.ludo .fan, .vault .fan { --side: 170px; --mid: 190px; --shift: 128px; align-self: center; height: 450px; }
 
 @media (prefers-color-scheme: dark) {
   .vault { background: #1a2318; color: #e6efe0; --btn: #b9d8a6; --btn-text: #14210f; --pill: #2d4426; --pill-text: #c8e8b5; --ring: #b9d8a6; }
@@ -270,7 +270,7 @@ a.tile:hover { border-color: color-mix(in srgb, var(--text) 30%, var(--line)); }
 .notice a { color: var(--accent); }
 
 @media (max-width: 1100px) and (min-width: 861px) {
-  .ludo .fan { --side: 140px; --mid: 156px; --shift: 100px; height: 380px; }
+  .ludo .fan, .vault .fan { --side: 140px; --mid: 156px; --shift: 100px; height: 380px; }
 }
 
 @media (max-width: 860px) {
@@ -279,7 +279,7 @@ a.tile:hover { border-color: color-mix(in srgb, var(--text) 30%, var(--line)); }
   .fan { --side: 150px; --mid: 168px; --shift: 92px; height: 390px; }
   .fan .phone { top: 30px; }
   .fan .center { top: 4px; }
-  .ludo .fan { --side: 140px; --mid: 156px; --shift: 92px; height: 370px; }
+  .ludo .fan, .vault .fan { --side: 140px; --mid: 156px; --shift: 92px; height: 370px; }
   .stage { padding: 28px 20px; border-radius: 28px; }
   .pair { gap: 12px; }
   .pair .phone { width: calc(50% - 6px); max-width: 200px; padding: 5px; border-radius: 26px; }
@@ -331,7 +331,7 @@ a.tile:hover { border-color: color-mix(in srgb, var(--text) 30%, var(--line)); }
 @media (max-width: 420px) {
   .site-header nav { flex-wrap: wrap; width: calc(100% + 12px); gap: 0; margin-inline: -6px; font-size: 14px; }
   .site-header nav a { padding: 6px; }
-  .ludo .fan { --side: 120px; --mid: 136px; --shift: 80px; height: 320px; }
+  .ludo .fan, .vault .fan { --side: 120px; --mid: 136px; --shift: 80px; height: 320px; }
 }
 
 /* Narrowest phones: step buttons use the full width so their labels stay on one line. */
