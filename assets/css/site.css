@@ -139,6 +139,8 @@ a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
 .feature.flip { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); padding: 36px 36px 0 0; }
 .feature.flip .copy { padding-top: 0; }
 .feature.flip .browser { order: -1; border-width: 1px 1px 0 0; border-radius: 0 14px 0 0; }
+.feature.flip .shots { order: -1; padding: 0 96px 0 0; }
+.feature.flip .phone.over { left: auto; right: 0; }
 /* An app without a screenshot: one wide row, after the screenshot cards. */
 .web { display: grid; grid-template-columns: 56px minmax(0, 1fr) auto; align-items: center; gap: 2px 20px; padding: 24px 36px; border-radius: 24px; }
 .web + .web { margin-top: 16px; }
@@ -197,6 +199,8 @@ a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
   .feature .phone.over { width: 104px; bottom: -40px; padding: 4px; border-radius: 20px; }
   .feature .phone.over img { border-radius: 16px; }
   .feature.flip .browser { order: 0; border-width: 1px 0 0 1px; border-radius: 14px 0 0 0; }
+  .feature.flip .shots { order: 0; padding: 0 0 0 64px; }
+  .feature.flip .phone.over { left: 0; right: auto; }
   .web { grid-template-columns: minmax(0, 1fr); gap: 10px; padding: 24px; }
   .web .icon, .web .desc, .web .foot { grid-area: auto; }
   .web .foot { flex-direction: row; align-items: center; }
