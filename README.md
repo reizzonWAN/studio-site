@@ -26,8 +26,11 @@ match `PAGES` in `dental-webpage/backend/app/site.py`.
 1. Add its icon to `assets/icons/` (square, at least 112 px).
 2. **Phone app or game:** copy a `<section class="stage …">` in `index.html` and give it its own colour class in
    `site.css`. Portrait screens go in `.pair` with `.phone` frames (480 px wide WebP); landscape screens go in
-   `.screens` (960 px wide WebP). **Web app:** copy an `<a class="feature">` card (add `flip` on every
-   other one) with a 1200×750 WebP screenshot from sample data, or an `<a class="web">` row if there is none.
+   `.screens` (960 px wide WebP). **Business web app:** copy an `<article class="gallery" data-gallery>` card:
+   five web screens (`<app>-web-<screen>.webp` at 1440×900 plus a 400×250 `-thumb.webp`), and, if the app has a
+   phone app, five phone screens (`<app>-app-<screen>.webp`, 540 px wide) behind the Web app / Mobile app switch
+   (`assets/js/gallery.js`). Leave out the `.g-switch` and `.g-app` blocks when there is no phone app. Use sample
+   data only. A website with one screenshot uses an `<a class="feature">` card, and one with none an `<a class="web">` row.
 3. Set the status in the `.pill` (Live on Google Play, Closed testing, Coming soon). When an app goes live, add its
    store link. When Ludo leaves closed testing, replace the `.access` block with a store button.
 4. Add the app's name to the meta description in `<head>`.

@@ -7,7 +7,7 @@
   <meta name="description" content="Apps, games and web software designed and built end to end by Online Build Studio: Vault, Ludo, NomNom, Dental Management, Care First, Attendance and Fund Circle.">
   <link rel="canonical" href="https://onlinebuildstudio.com/">
   <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/css/site.css?v=8">
+  <link rel="stylesheet" href="/assets/css/site.css?v=9">
   <meta name="theme-color" content="#f6f4ee" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0d0f12" media="(prefers-color-scheme: dark)">
   <meta property="og:type" content="website">
@@ -151,7 +151,8 @@
     </section>
 
     <section class="webs wrap" aria-labelledby="web-title">
-      <h2 class="section-title" id="web-title">On the web</h2>
+      <h2 class="section-title" id="web-title">On the web and in your pocket</h2>
+      <p class="section-lead">Five screens from each business app. Where an app also runs on phones, switch to Mobile app to see it there.</p>
 
       <a class="feature" href="https://carefirst.onlinebuildstudio.com/">
         <span class="copy">
@@ -166,50 +167,112 @@
         </span>
       </a>
 
-      <a class="feature flip" href="https://fund.onlinebuildstudio.com/">
-        <span class="copy">
-          <img class="icon" src="/assets/icons/fund-circle.svg" alt="" width="56" height="56">
-          <span class="name">Fund Circle</span>
-          <span class="desc">A savings group for friends and family: monthly deposits, a rotating collector, and member loans with approvals.</span>
-          <span class="foot"><span class="platforms">Web</span><span class="visit">Visit site <span aria-hidden="true">↗</span></span></span>
-        </span>
-        <span class="shots">
-          <span class="browser">
-            <span class="dots" aria-hidden="true"></span>
-            <img src="/assets/img/fund-circle-dashboard.webp?v=2" alt="Fund Circle overview with fund totals and member deposits, sample data" width="1200" height="750" loading="lazy">
-          </span>
-          <span class="phone over"><img src="/assets/img/fund-circle-home.webp" alt="Fund Circle phone app, home screen with this month's dues and the group fund, sample data" width="480" height="960" loading="lazy"></span>
-        </span>
-      </a>
+      <article class="gallery" id="attendance" aria-labelledby="attendance-name" data-gallery>
+        <div class="g-head">
+          <div class="g-id">
+            <img class="icon" src="/assets/icons/attendance.svg?v=2" alt="" width="56" height="56">
+            <div>
+              <h3 class="name" id="attendance-name">Attendance</h3>
+              <p class="desc">Check in from the office network, ask for leave and send weekly timesheets, with live dashboards and monthly exports for the office. For schools, offices and companies.</p>
+              <p class="g-meta"><span class="platforms">Web · iOS · Android</span><a class="visit" href="https://attendance.onlinebuildstudio.com/">Visit site <span aria-hidden="true">↗</span></a></p>
+            </div>
+          </div>
+          <div class="g-switch" role="group" aria-label="Attendance screenshots" hidden>
+            <button type="button" aria-pressed="true" aria-controls="attendance-web" data-view="web">Web app <span class="g-n">· 5</span></button>
+            <button type="button" aria-pressed="false" aria-controls="attendance-app" data-view="app">Mobile app <span class="g-n">· 5</span></button>
+          </div>
+        </div>
+        <div class="g-web" id="attendance-web" data-panel="web">
+          <figure class="g-stage">
+            <div class="g-frame"><div class="g-bar" aria-hidden="true"><span></span><span></span><span></span><span class="g-domain">attendance.onlinebuildstudio.com</span></div>
+              <img data-stage src="/assets/img/attendance-web-dashboard.webp" alt="Attendance, Dashboard: who is in, the last five working days and leave to review, sample data" width="1440" height="900" loading="lazy" decoding="async"></div>
+            <figcaption class="g-cap" aria-live="polite"><span><strong data-label>Dashboard</strong> <span class="g-note">— <span data-note>who is in, the last five working days and leave to review</span></span></span><span class="g-count"><span data-num>1</span> / 5</span></figcaption>
+          </figure>
+          <ul class="g-thumbs" aria-label="Attendance web screens">
+            <li><button type="button" aria-pressed="true" data-src="/assets/img/attendance-web-dashboard.webp" data-alt="Attendance, Dashboard: who is in, the last five working days and leave to review, sample data" data-label="Dashboard" data-note="who is in, the last five working days and leave to review"><span class="g-t"><img src="/assets/img/attendance-web-dashboard-thumb.webp" alt="" width="400" height="250" loading="lazy" decoding="async"></span><span class="g-tl">1 · Dashboard</span></button></li>
+            <li><button type="button" aria-pressed="false" data-src="/assets/img/attendance-web-team.webp" data-alt="Attendance, Team attendance: everyone’s check-ins for the day, sample data" data-label="Team attendance" data-note="everyone’s check-ins for the day"><span class="g-t"><img src="/assets/img/attendance-web-team-thumb.webp" alt="" width="400" height="250" loading="lazy" decoding="async"></span><span class="g-tl">2 · Team attendance</span></button></li>
+            <li><button type="button" aria-pressed="false" data-src="/assets/img/attendance-web-leave.webp" data-alt="Attendance, Leave requests: approve or decline in one place, sample data" data-label="Leave requests" data-note="approve or decline in one place"><span class="g-t"><img src="/assets/img/attendance-web-leave-thumb.webp" alt="" width="400" height="250" loading="lazy" decoding="async"></span><span class="g-tl">3 · Leave requests</span></button></li>
+            <li><button type="button" aria-pressed="false" data-src="/assets/img/attendance-web-reports.webp" data-alt="Attendance, Reports: monthly totals and exports, sample data" data-label="Reports" data-note="monthly totals and exports"><span class="g-t"><img src="/assets/img/attendance-web-reports-thumb.webp" alt="" width="400" height="250" loading="lazy" decoding="async"></span><span class="g-tl">4 · Reports</span></button></li>
+            <li><button type="button" aria-pressed="false" data-src="/assets/img/attendance-web-my-day.webp" data-alt="Attendance, My day: a staff member’s own check-in view, sample data" data-label="My day" data-note="a staff member’s own check-in view"><span class="g-t"><img src="/assets/img/attendance-web-my-day-thumb.webp" alt="" width="400" height="250" loading="lazy" decoding="async"></span><span class="g-tl">5 · My day</span></button></li>
+          </ul>
+        </div>
+        <div class="g-app" id="attendance-app" data-panel="app">
+          <ul class="g-phones" aria-label="Attendance phone screens">
+            <li><figure><span class="phone"><img src="/assets/img/attendance-app-today.webp" alt="Attendance phone app, My day: check in on office Wi-Fi, sample data" width="540" height="1169" loading="lazy" decoding="async"></span><figcaption><strong>My day</strong><span>check in on office Wi-Fi</span></figcaption></figure></li>
+            <li><figure><span class="phone"><img src="/assets/img/attendance-app-timesheet.webp" alt="Attendance phone app, Timesheet: send the week, sample data" width="540" height="1169" loading="lazy" decoding="async"></span><figcaption><strong>Timesheet</strong><span>send the week</span></figcaption></figure></li>
+            <li><figure><span class="phone"><img src="/assets/img/attendance-app-leave.webp" alt="Attendance phone app, Leave: ask for time off, sample data" width="540" height="1169" loading="lazy" decoding="async"></span><figcaption><strong>Leave</strong><span>ask for time off</span></figcaption></figure></li>
+            <li><figure><span class="phone"><img src="/assets/img/attendance-app-approve.webp" alt="Attendance phone app, Approve: leave waiting for a manager, sample data" width="540" height="1169" loading="lazy" decoding="async"></span><figcaption><strong>Approve</strong><span>sign off leave</span></figcaption></figure></li>
+            <li><figure><span class="phone"><img src="/assets/img/attendance-app-inbox.webp" alt="Attendance phone app, Inbox: notices and replies, sample data" width="540" height="1169" loading="lazy" decoding="async"></span><figcaption><strong>Inbox</strong><span>notices and replies</span></figcaption></figure></li>
+          </ul>
+        </div>
+      </article>
 
-      <a class="feature" href="https://attendance.onlinebuildstudio.com/">
-        <span class="copy">
-          <img class="icon" src="/assets/icons/attendance.svg?v=2" alt="" width="56" height="56">
-          <span class="name">Attendance</span>
-          <span class="desc">Check in from the office network, ask for leave and send weekly timesheets, with live dashboards and monthly exports for the office. For schools, offices and companies.</span>
-          <span class="foot"><span class="platforms">Web · iOS · Android</span><span class="visit">Visit site <span aria-hidden="true">↗</span></span></span>
-        </span>
-        <span class="shots">
-          <span class="browser">
-            <span class="dots" aria-hidden="true"></span>
-            <img src="/assets/img/attendance-dashboard.webp" alt="Attendance dashboard with who is present, the last five working days and leave to review, sample data" width="1200" height="750" loading="lazy">
-          </span>
-          <span class="phone over"><img src="/assets/img/attendance-today.webp" alt="Attendance phone app, My day screen, checked in from the office network" width="480" height="1039" loading="lazy"></span>
-        </span>
-      </a>
+      <article class="gallery" id="fund-circle" aria-labelledby="fund-circle-name" data-gallery>
+        <div class="g-head">
+          <div class="g-id">
+            <img class="icon" src="/assets/icons/fund-circle.svg" alt="" width="56" height="56">
+            <div>
+              <h3 class="name" id="fund-circle-name">Fund Circle</h3>
+              <p class="desc">A savings group for friends and family: monthly deposits, a rotating collector, and member loans with approvals.</p>
+              <p class="g-meta"><span class="platforms">Web</span><a class="visit" href="https://fund.onlinebuildstudio.com/">Visit site <span aria-hidden="true">↗</span></a></p>
+            </div>
+          </div>
+          <div class="g-switch" role="group" aria-label="Fund Circle screenshots" hidden>
+            <button type="button" aria-pressed="true" aria-controls="fund-circle-web" data-view="web">Web app <span class="g-n">· 5</span></button>
+            <button type="button" aria-pressed="false" aria-controls="fund-circle-app" data-view="app">Mobile app <span class="g-n">· 5</span></button>
+          </div>
+        </div>
+        <div class="g-web" id="fund-circle-web" data-panel="web">
+          <figure class="g-stage">
+            <div class="g-frame"><div class="g-bar" aria-hidden="true"><span></span><span></span><span></span><span class="g-domain">fund.onlinebuildstudio.com</span></div>
+              <img data-stage src="/assets/img/fund-circle-web-overview.webp" alt="Fund Circle, Overview: fund totals and this month’s deposits, sample data" width="1440" height="900" loading="lazy" decoding="async"></div>
+            <figcaption class="g-cap" aria-live="polite"><span><strong data-label>Overview</strong> <span class="g-note">— <span data-note>fund totals and this month’s deposits</span></span></span><span class="g-count"><span data-num>1</span> / 5</span></figcaption>
+          </figure>
+          <ul class="g-thumbs" aria-label="Fund Circle web screens">
+            <li><button type="button" aria-pressed="true" data-src="/assets/img/fund-circle-web-overview.webp" data-alt="Fund Circle, Overview: fund totals and this month’s deposits, sample data" data-label="Overview" data-note="fund totals and this month’s deposits"><span class="g-t"><img src="/assets/img/fund-circle-web-overview-thumb.webp" alt="" width="400" height="250" loading="lazy" decoding="async"></span><span class="g-tl">1 · Overview</span></button></li>
+            <li><button type="button" aria-pressed="false" data-src="/assets/img/fund-circle-web-members.webp" data-alt="Fund Circle, Members: everyone in the group and their logins, sample data" data-label="Members" data-note="everyone in the group and their logins"><span class="g-t"><img src="/assets/img/fund-circle-web-members-thumb.webp" alt="" width="400" height="250" loading="lazy" decoding="async"></span><span class="g-tl">2 · Members</span></button></li>
+            <li><button type="button" aria-pressed="false" data-src="/assets/img/fund-circle-web-deposits.webp" data-alt="Fund Circle, Deposits: who has paid, who is waiting and where to pay, sample data" data-label="Deposits" data-note="who has paid, who is waiting and where to pay"><span class="g-t"><img src="/assets/img/fund-circle-web-deposits-thumb.webp" alt="" width="400" height="250" loading="lazy" decoding="async"></span><span class="g-tl">3 · Deposits</span></button></li>
+            <li><button type="button" aria-pressed="false" data-src="/assets/img/fund-circle-web-loans.webp" data-alt="Fund Circle, Loans: money to lend, approvals and the loan register, sample data" data-label="Loans" data-note="money to lend, approvals and the loan register"><span class="g-t"><img src="/assets/img/fund-circle-web-loans-thumb.webp" alt="" width="400" height="250" loading="lazy" decoding="async"></span><span class="g-tl">4 · Loans</span></button></li>
+            <li><button type="button" aria-pressed="false" data-src="/assets/img/fund-circle-web-requests.webp" data-alt="Fund Circle, Requests: payments to verify and waivers to approve, sample data" data-label="Requests" data-note="payments to verify and waivers to approve"><span class="g-t"><img src="/assets/img/fund-circle-web-requests-thumb.webp" alt="" width="400" height="250" loading="lazy" decoding="async"></span><span class="g-tl">5 · Requests</span></button></li>
+          </ul>
+        </div>
+        <div class="g-app" id="fund-circle-app" data-panel="app">
+          <ul class="g-phones" aria-label="Fund Circle phone screens">
+            <li><figure><span class="phone"><img src="/assets/img/fund-circle-app-home.webp" alt="Fund Circle phone app, Home: this month’s dues, sample data" width="540" height="1080" loading="lazy" decoding="async"></span><figcaption><strong>Home</strong><span>this month’s dues</span></figcaption></figure></li>
+            <li><figure><span class="phone"><img src="/assets/img/fund-circle-app-deposit.webp" alt="Fund Circle phone app, Deposit: pay and upload a receipt, sample data" width="540" height="1080" loading="lazy" decoding="async"></span><figcaption><strong>Deposit</strong><span>pay and upload a receipt</span></figcaption></figure></li>
+            <li><figure><span class="phone"><img src="/assets/img/fund-circle-app-loans.webp" alt="Fund Circle phone app, Loans: what you owe, sample data" width="540" height="1080" loading="lazy" decoding="async"></span><figcaption><strong>Loans</strong><span>what you owe</span></figcaption></figure></li>
+            <li><figure><span class="phone"><img src="/assets/img/fund-circle-app-apply.webp" alt="Fund Circle phone app, Apply: ask the group for a loan, sample data" width="540" height="1080" loading="lazy" decoding="async"></span><figcaption><strong>Apply</strong><span>ask the group for a loan</span></figcaption></figure></li>
+            <li><figure><span class="phone"><img src="/assets/img/fund-circle-app-collector.webp" alt="Fund Circle phone app, Collector: this month’s collector, sample data" width="540" height="1080" loading="lazy" decoding="async"></span><figcaption><strong>Collector</strong><span>this month’s collector</span></figcaption></figure></li>
+          </ul>
+        </div>
+      </article>
 
-      <a class="feature flip" href="https://dental.onlinebuildstudio.com/">
-        <span class="copy">
-          <img class="icon" src="/assets/icons/dental-management.svg" alt="" width="56" height="56">
-          <span class="name">Dental Management</span>
-          <span class="desc">Scheduling, patient charts, billing, and day-to-day operations for dental clinics.</span>
-          <span class="foot"><span class="platforms">Web</span><span class="visit">Open app <span aria-hidden="true">↗</span></span></span>
-        </span>
-        <span class="browser">
-          <span class="dots" aria-hidden="true"></span>
-          <img src="/assets/img/dental-management-book.webp?v=2" alt="Dental Management appointment book with three clinicians, patients in chair and a waiting room, sample data" width="1200" height="750" loading="lazy">
-        </span>
-      </a>
+      <article class="gallery" id="dental-management" aria-labelledby="dental-management-name" data-gallery>
+        <div class="g-head">
+          <div class="g-id">
+            <img class="icon" src="/assets/icons/dental-management.svg" alt="" width="56" height="56">
+            <div>
+              <h3 class="name" id="dental-management-name">Dental Management</h3>
+              <p class="desc">Scheduling, patient charts, billing, and day-to-day operations for dental clinics.</p>
+              <p class="g-meta"><span class="platforms">Web</span><a class="visit" href="https://dental.onlinebuildstudio.com/">Open app <span aria-hidden="true">↗</span></a></p>
+            </div>
+          </div>
+        </div>
+        <div class="g-web" id="dental-management-web" data-panel="web">
+          <figure class="g-stage">
+            <div class="g-frame"><div class="g-bar" aria-hidden="true"><span></span><span></span><span></span><span class="g-domain">dental.onlinebuildstudio.com</span></div>
+              <img data-stage src="/assets/img/dental-management-web-book.webp" alt="Dental Management, Appointment book: three clinicians, their chairs and the waiting room, sample data" width="1440" height="900" loading="lazy" decoding="async"></div>
+            <figcaption class="g-cap" aria-live="polite"><span><strong data-label>Appointment book</strong> <span class="g-note">— <span data-note>three clinicians, their chairs and the waiting room</span></span></span><span class="g-count"><span data-num>1</span> / 5</span></figcaption>
+          </figure>
+          <ul class="g-thumbs" aria-label="Dental Management web screens">
+            <li><button type="button" aria-pressed="true" data-src="/assets/img/dental-management-web-book.webp" data-alt="Dental Management, Appointment book: three clinicians, their chairs and the waiting room, sample data" data-label="Appointment book" data-note="three clinicians, their chairs and the waiting room"><span class="g-t"><img src="/assets/img/dental-management-web-book-thumb.webp" alt="" width="400" height="250" loading="lazy" decoding="async"></span><span class="g-tl">1 · Appointment book</span></button></li>
+            <li><button type="button" aria-pressed="false" data-src="/assets/img/dental-management-web-desk.webp" data-alt="Dental Management, Front desk: expected, waiting, in the chair and at checkout, sample data" data-label="Front desk" data-note="expected, waiting, in the chair and at checkout"><span class="g-t"><img src="/assets/img/dental-management-web-desk-thumb.webp" alt="" width="400" height="250" loading="lazy" decoding="async"></span><span class="g-tl">2 · Front desk</span></button></li>
+            <li><button type="button" aria-pressed="false" data-src="/assets/img/dental-management-web-patient.webp" data-alt="Dental Management, Patient record: contact details, medical history and alerts, sample data" data-label="Patient record" data-note="contact details, medical history and alerts"><span class="g-t"><img src="/assets/img/dental-management-web-patient-thumb.webp" alt="" width="400" height="250" loading="lazy" decoding="async"></span><span class="g-tl">3 · Patient record</span></button></li>
+            <li><button type="button" aria-pressed="false" data-src="/assets/img/dental-management-web-plan.webp" data-alt="Dental Management, Treatment plan: planned, accepted and completed work, sample data" data-label="Treatment plan" data-note="planned, accepted and completed work"><span class="g-t"><img src="/assets/img/dental-management-web-plan-thumb.webp" alt="" width="400" height="250" loading="lazy" decoding="async"></span><span class="g-tl">4 · Treatment plan</span></button></li>
+            <li><button type="button" aria-pressed="false" data-src="/assets/img/dental-management-web-billing.webp" data-alt="Dental Management, Billing and recall: balances due and patients to call back, sample data" data-label="Billing and recall" data-note="balances due and patients to call back"><span class="g-t"><img src="/assets/img/dental-management-web-billing-thumb.webp" alt="" width="400" height="250" loading="lazy" decoding="async"></span><span class="g-tl">5 · Billing and recall</span></button></li>
+          </ul>
+        </div>
+      </article>
 
     </section>
 
@@ -242,5 +305,6 @@
     </ul>
   </footer>
   <script src="/assets/js/copy.js?v=1" defer></script>
+  <script src="/assets/js/gallery.js?v=1" defer></script>
 </body>
 </html>
