@@ -3,12 +3,13 @@
 The front page of **onlinebuildstudio.com**: one page listing every app. It is served from the VPS
 (`2.29.152.218`) by the shared edge Caddy (repo `caddy`, site file `sites/studio.caddy`).
 
-Plain HTML and CSS, no build step, no JavaScript on the main page, no web fonts. Light and dark follow the system.
+Plain HTML and CSS, no build step, no web fonts. Two small scripts add the screenshot galleries and the copy-address
+button; the page works without them. Light and dark follow the system.
 
 ## Layout
 
 ```
-index.html            the hub: header, hero, one section per phone app or game, web app cards, contact, footer
+index.html            the hub: header, hero, product strip, phone apps and games, business apps, contact, footer
 assets/css/site.css   all styles (light and dark tokens at the top)
 assets/icons/         app icons (square; shown at 56 px) and the studio favicon
 assets/img/           app screenshots (WebP, sample data only)
@@ -24,18 +25,25 @@ match `PAGES` in `dental-webpage/backend/app/site.py`.
 ## Add or update an app
 
 1. Add its icon to `assets/icons/` (square, at least 112 px).
-2. **Phone app or game:** copy a `<section class="stage …">` in `index.html` and give it its own colour class in
-   `site.css`. Portrait screens go in `.pair` with `.phone` frames (480 px wide WebP); landscape screens go in
-   `.screens` (960 px wide WebP). **Business web app:** copy an `<article class="gallery" data-gallery>` card:
+2. Add a link to the `.products` strip under the hero (icon, name, status), with a `p-<app>` tint class in
+   `site.css` for light and dark.
+3. **Phone app or game:** copy an `<article class="stage …">` in the `.apps` section and give it its own colour class
+   in `site.css`. Two portrait screens go in `.pair`, three in `.fan`, with `.phone` frames (480 px wide WebP);
+   landscape screens go in `.screens` (960 px wide WebP). **Business app:** copy an
+   `<article class="gallery biz <app>" data-gallery>` card and add the app's tint, ink, button and pill colours as a
+   `.<app>` class in `site.css` (light, and dark under `prefers-color-scheme`). The head holds a serif `.lead` line
+   and a `.desc`; the card holds
    five web screens (`<app>-web-<screen>.webp` at 1440×900 plus a 400×250 `-thumb.webp`), and, if the app has a
    phone app, five phone screens (`<app>-app-<screen>.webp`, 540 px wide) behind the Web app / Mobile app switch
    (`assets/js/gallery.js`). Leave out the `.g-switch` and `.g-app` blocks when there is no phone app. Use sample
-   data only. A website with one screenshot uses an `<a class="feature">` card, and one with none an `<a class="web">` row.
-3. Set the status in the `.pill` (Live on Google Play, Closed testing, Coming soon). When an app goes live, add its
-   store link. When Ludo leaves closed testing, replace the `.access` block with a store button.
-4. Add the app's name to the meta description in `<head>`.
-5. After changing `site.css`, bump the `?v=` on its link in `index.html` and `404.html`.
-6. Commit, push, and deploy (below).
+   data only. A website with one screenshot uses an `<article class="feature biz <app>">` card, and one with none an
+   `<a class="web">` row.
+4. Set the status in the `.pill` (Live on Google Play, Closed testing, Coming soon). When an app goes live, add its store
+   link to its card and to the contact section's "Get the apps" tile. When Ludo leaves closed testing, replace the
+   `.access` block with a store button.
+5. Add the app's name to the meta description in `<head>`.
+6. After changing `site.css`, bump the `?v=` on its link in `index.html` and `404.html`.
+7. Commit, push, and deploy (below).
 
 ## Preview locally
 

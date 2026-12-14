@@ -7,7 +7,7 @@
   <meta name="description" content="Apps, games and web software designed and built end to end by Online Build Studio: Vault, Ludo, NomNom, Dental Management, Care First, Attendance and Fund Circle.">
   <link rel="canonical" href="https://onlinebuildstudio.com/">
   <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/css/site.css?v=9">
+  <link rel="stylesheet" href="/assets/css/site.css?v=10">
   <meta name="theme-color" content="#f6f4ee" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0d0f12" media="(prefers-color-scheme: dark)">
   <meta property="og:type" content="website">
@@ -25,10 +25,10 @@
   <header class="site-header wrap">
     <a class="brand" href="/"><img src="/assets/icons/favicon.svg" alt="" width="30" height="30">Online Build Studio</a>
     <nav aria-label="Main">
-      <a href="#apps">Apps</a>
+      <a href="#apps">Phone apps</a>
+      <a href="#web">Business apps</a>
       <a href="#early-access">Early access</a>
-      <a href="https://legal.onlinebuildstudio.com/">Legal</a>
-      <a href="mailto:ashish.srtha@gmail.com">Contact</a>
+      <a href="#contact">Contact</a>
     </nav>
   </header>
 
@@ -36,7 +36,7 @@
     <section class="hero wrap">
       <div>
         <h1>Apps and websites, built end to end.</h1>
-        <p>Phone apps, games and web software, designed and shipped by one small studio.</p>
+        <p>Phone apps, games and business software for the web, designed and shipped by one small studio.</p>
         <div class="cta">
           <a class="btn solid" href="#apps">See the apps</a>
           <a class="btn" href="#early-access">Try Ludo early</a>
@@ -49,137 +49,172 @@
       </div>
     </section>
 
-    <section class="stage vault wrap" id="apps" aria-labelledby="vault-title">
-      <div class="copy">
-        <div class="title">
-          <img class="icon" src="/assets/icons/vault.svg" alt="" width="56" height="56">
-          <div>
-            <h2 id="vault-title">Vault</h2>
-            <span class="pill">Live on Google Play</span>
-          </div>
-        </div>
-        <p class="lead">Passwords and documents, locked on your phone.</p>
-        <p>A password manager and document wallet. Everything is encrypted on your phone, with no server in between.</p>
-        <ul class="chips">
-          <li>No account</li>
-          <li>No server</li>
-          <li>Expiry reminders</li>
-        </ul>
-        <a class="btn solid" href="https://play.google.com/store/apps/details?id=dev.vault.app">Get it on Google Play <span aria-hidden="true">↗</span></a>
-        <p class="links">
-          <a href="https://legal.onlinebuildstudio.com/vault/privacy/">Privacy</a>
-          <a href="https://legal.onlinebuildstudio.com/vault/terms/">Terms</a>
-        </p>
-      </div>
-      <div class="pair">
-        <div class="phone"><img src="/assets/img/vault-home.webp" alt="Vault home screen with password health and saved items" width="480" height="1067" loading="lazy"></div>
-        <div class="phone low"><img src="/assets/img/vault-documents.webp" alt="Vault document wallet with passport, insurance and bank cards" width="480" height="1067" loading="lazy"></div>
-      </div>
-    </section>
+    <nav class="products wrap" aria-label="All products">
+      <a class="p-vault" href="#vault"><img src="/assets/icons/vault.svg" alt="" width="36" height="36"><span><b>Vault</b><small>On Google Play</small></span></a>
+      <a class="p-ludo" href="#early-access"><img src="/assets/icons/ludo.png" alt="" width="36" height="36"><span><b>Ludo</b><small>Early access</small></span></a>
+      <a class="p-nomnom" href="#nomnom"><img src="/assets/icons/nomnom.png" alt="" width="36" height="36"><span><b>NomNom</b><small>Coming soon</small></span></a>
+      <a class="p-care" href="#care-first"><img src="/assets/icons/care-first.png" alt="" width="36" height="36"><span><b>Care First</b><small>Website</small></span></a>
+      <a class="p-attendance" href="#attendance"><img src="/assets/icons/attendance.svg?v=2" alt="" width="36" height="36"><span><b>Attendance</b><small>Web · phone</small></span></a>
+      <a class="p-fund" href="#fund-circle"><img src="/assets/icons/fund-circle.svg" alt="" width="36" height="36"><span><b>Fund Circle</b><small>Web · phone</small></span></a>
+      <a class="p-dental" href="#dental-management"><img src="/assets/icons/dental-management.svg" alt="" width="36" height="36"><span><b>Dental</b><small>Web</small></span></a>
+    </nav>
 
-    <section class="stage ludo wrap" id="early-access" aria-labelledby="ludo-title">
-      <div class="copy">
-        <div class="title">
-          <img class="icon" src="/assets/icons/ludo.png" alt="" width="56" height="56">
-          <div>
-            <h2 id="ludo-title">Ludo</h2>
-            <span class="pill">Closed testing · Android</span>
-          </div>
-        </div>
-        <p class="lead">Flick the dice. Feel every roll.</p>
-        <p>Classic Ludo with a 3D die you fling across the board, smart bots and pass-and-play for up to four.</p>
-        <p class="links">
-          <a href="https://legal.onlinebuildstudio.com/ludo/privacy/">Privacy</a>
-          <a href="https://legal.onlinebuildstudio.com/ludo/terms/">Terms</a>
-        </p>
-      </div>
-      <div class="pair">
-        <div class="phone"><img src="/assets/img/ludo-home.webp" alt="Ludo start screen with pass-and-play and computer modes" width="480" height="1041" loading="lazy"></div>
-        <div class="phone low"><img src="/assets/img/ludo-move.webp" alt="Ludo board on a wooden table during a game" width="480" height="1041" loading="lazy"></div>
-      </div>
-      <div class="access">
-        <h3>Get early access in three steps</h3>
-        <ol class="steps">
-          <li>
-            <span class="no" aria-hidden="true">1</span>
-            <h4>Join the tester group</h4>
-            <p>Join our Google group with the account your phone uses for Google Play.</p>
-            <a class="btn solid" href="https://groups.google.com/g/myapp-closedgroup">Join the group <span aria-hidden="true">↗</span></a>
-          </li>
-          <li>
-            <span class="no" aria-hidden="true">2</span>
-            <h4>Become a tester</h4>
-            <p>Open the testing page and accept the invite.</p>
-            <a class="btn" href="https://play.google.com/apps/testing/com.reizongames.ludo">Open testing page <span aria-hidden="true">↗</span></a>
-          </li>
-          <li>
-            <span class="no" aria-hidden="true">3</span>
-            <h4>Install Ludo</h4>
-            <p>Get the game from Google Play on your Android phone.</p>
-            <a class="btn" href="https://play.google.com/store/apps/details?id=com.reizongames.ludo">Open in Google Play <span aria-hidden="true">↗</span></a>
-          </li>
-        </ol>
-        <p class="same">Use the same Google account for all three steps.</p>
-      </div>
-    </section>
+    <section class="apps wrap" aria-labelledby="apps">
+      <h2 class="section-title" id="apps">On your phone</h2>
 
-    <section class="stage nomnom wrap" aria-labelledby="nomnom-title">
-      <div class="copy">
-        <div class="title">
-          <img class="icon" src="/assets/icons/nomnom.png" alt="" width="56" height="56">
-          <div>
-            <h2 id="nomnom-title">NomNom</h2>
-            <span class="pill">Coming soon · Android</span>
-          </div>
-        </div>
-        <p class="lead">Eat the sky. Grow into a Singularity.</p>
-        <p>A bright, fast space arena. Start as a tiny Mote, swallow anything smaller and keep clear of anything bigger, in five-minute rounds online or in offline practice against bots.</p>
-        <ul class="chips">
-          <li>No account</li>
-          <li>No ads</li>
-          <li>No purchases</li>
-        </ul>
-        <p class="links">
-          <a href="https://legal.onlinebuildstudio.com/nomnom/privacy/">Privacy</a>
-          <a href="https://legal.onlinebuildstudio.com/nomnom/terms/">Terms</a>
-        </p>
-      </div>
-      <div class="screens">
-        <div class="screen"><img src="/assets/img/nomnom-arena.webp" alt="NomNom arena with creatures, glowing matter and a leaderboard" width="960" height="540" loading="lazy"></div>
-        <div class="screen"><img src="/assets/img/nomnom-home.webp" alt="NomNom home screen with online and practice modes" width="960" height="540" loading="lazy"></div>
-      </div>
-    </section>
-
-    <section class="webs wrap" aria-labelledby="web-title">
-      <h2 class="section-title" id="web-title">On the web and in your pocket</h2>
-      <p class="section-lead">Five screens from each business app. Where an app also runs on phones, switch to Mobile app to see it there.</p>
-
-      <a class="feature" href="https://carefirst.onlinebuildstudio.com/">
-        <span class="copy">
-          <img class="icon" src="/assets/icons/care-first.png" alt="" width="56" height="56">
-          <span class="name">Care First</span>
-          <span class="desc">A dental clinic website with online booking, and a content studio the clinic team uses to run it.</span>
-          <span class="foot"><span class="platforms">Website</span><span class="visit">Visit site <span aria-hidden="true">↗</span></span></span>
-        </span>
-        <span class="browser">
-          <span class="dots" aria-hidden="true"></span>
-          <img src="/assets/img/care-first-home.webp" alt="Care First home page with a consultation button and treatment choices" width="1200" height="750" loading="lazy">
-        </span>
-      </a>
-
-      <article class="gallery" id="attendance" aria-labelledby="attendance-name" data-gallery>
-        <div class="g-head">
-          <div class="g-id">
-            <img class="icon" src="/assets/icons/attendance.svg?v=2" alt="" width="56" height="56">
+      <article class="stage vault" id="vault" aria-labelledby="vault-title">
+        <div class="copy">
+          <div class="title">
+            <img class="icon" src="/assets/icons/vault.svg" alt="" width="56" height="56">
             <div>
-              <h3 class="name" id="attendance-name">Attendance</h3>
-              <p class="desc">Check in from the office network, ask for leave and send weekly timesheets, with live dashboards and monthly exports for the office. For schools, offices and companies.</p>
-              <p class="g-meta"><span class="platforms">Web · iOS · Android</span><a class="visit" href="https://attendance.onlinebuildstudio.com/">Visit site <span aria-hidden="true">↗</span></a></p>
+              <h3 id="vault-title">Vault</h3>
+              <span class="pill">Live on Google Play</span>
             </div>
           </div>
-          <div class="g-switch" role="group" aria-label="Attendance screenshots" hidden>
-            <button type="button" aria-pressed="true" aria-controls="attendance-web" data-view="web">Web app <span class="g-n">· 5</span></button>
-            <button type="button" aria-pressed="false" aria-controls="attendance-app" data-view="app">Mobile app <span class="g-n">· 5</span></button>
+          <p class="lead">Passwords and documents, locked on your phone.</p>
+          <p>A password manager and document wallet. Everything is encrypted on your phone, with no server in between.</p>
+          <ul class="chips">
+            <li>No account</li>
+            <li>No server</li>
+            <li>Expiry reminders</li>
+          </ul>
+          <a class="btn solid" href="https://play.google.com/store/apps/details?id=dev.vault.app">Get it on Google Play <span aria-hidden="true">↗</span></a>
+          <p class="links">
+            <a href="https://legal.onlinebuildstudio.com/vault/privacy/">Privacy</a>
+            <a href="https://legal.onlinebuildstudio.com/vault/terms/">Terms</a>
+          </p>
+        </div>
+        <div class="pair">
+          <div class="phone"><img src="/assets/img/vault-home.webp" alt="Vault home screen with password health and saved items" width="480" height="1067" loading="lazy"></div>
+          <div class="phone low"><img src="/assets/img/vault-documents.webp" alt="Vault document wallet with passport, insurance and bank cards" width="480" height="1067" loading="lazy"></div>
+        </div>
+      </article>
+
+      <article class="stage ludo" id="early-access" aria-labelledby="ludo-title">
+        <div class="copy">
+          <div class="title">
+            <img class="icon" src="/assets/icons/ludo.png" alt="" width="56" height="56">
+            <div>
+              <h3 id="ludo-title">Ludo</h3>
+              <span class="pill">Closed testing · Android</span>
+            </div>
+          </div>
+          <p class="lead">Flick the dice. Feel every roll.</p>
+          <p>Classic Ludo with a 3D die you fling across the board, smart bots and pass-and-play for up to four.</p>
+          <ul class="chips">
+            <li>Smart bots</li>
+            <li>Pass-and-play</li>
+            <li>Up to 4 players</li>
+          </ul>
+          <p class="links">
+            <a href="https://legal.onlinebuildstudio.com/ludo/privacy/">Privacy</a>
+            <a href="https://legal.onlinebuildstudio.com/ludo/terms/">Terms</a>
+          </p>
+        </div>
+        <div class="fan">
+          <div class="phone left"><img src="/assets/img/ludo-home.webp" alt="Ludo start screen with pass-and-play and computer modes" width="480" height="1041" loading="lazy"></div>
+          <div class="phone right"><img src="/assets/img/ludo-move.webp" alt="Ludo board during a move" width="480" height="1041" loading="lazy"></div>
+          <div class="phone center"><img src="/assets/img/ludo-game.webp" alt="Ludo board on a wooden table" width="480" height="1041" loading="lazy"></div>
+        </div>
+        <div class="access">
+          <h4>Get early access in three steps <span class="same">· use the same Google account for all three</span></h4>
+          <ol class="steps">
+            <li>
+              <span class="no" aria-hidden="true">1</span>
+              <h5>Join the tester group</h5>
+              <p>Join our Google group with the account your phone uses for Google Play.</p>
+              <a class="btn solid" href="https://groups.google.com/g/myapp-closedgroup">Join the group <span aria-hidden="true">↗</span></a>
+            </li>
+            <li>
+              <span class="no" aria-hidden="true">2</span>
+              <h5>Become a tester</h5>
+              <p>Open the testing page and accept the invite.</p>
+              <a class="btn" href="https://play.google.com/apps/testing/com.reizongames.ludo">Open testing page <span aria-hidden="true">↗</span></a>
+            </li>
+            <li>
+              <span class="no" aria-hidden="true">3</span>
+              <h5>Install Ludo</h5>
+              <p>Get the game from Google Play on your Android phone.</p>
+              <a class="btn" href="https://play.google.com/store/apps/details?id=com.reizongames.ludo">Open in Google Play <span aria-hidden="true">↗</span></a>
+            </li>
+          </ol>
+        </div>
+      </article>
+
+      <article class="stage nomnom" id="nomnom" aria-labelledby="nomnom-title">
+        <div class="copy">
+          <div class="title">
+            <img class="icon" src="/assets/icons/nomnom.png" alt="" width="56" height="56">
+            <div>
+              <h3 id="nomnom-title">NomNom</h3>
+              <span class="pill">Coming soon · Android</span>
+            </div>
+          </div>
+          <p class="lead">Eat the sky. Grow into a Singularity.</p>
+          <p>A bright, fast space arena. Start as a tiny Mote, swallow anything smaller and keep clear of anything bigger, in five-minute rounds online or in offline practice against bots.</p>
+          <ul class="chips">
+            <li>No account</li>
+            <li>No ads</li>
+            <li>No purchases</li>
+          </ul>
+          <p class="links">
+            <a href="https://legal.onlinebuildstudio.com/nomnom/privacy/">Privacy</a>
+            <a href="https://legal.onlinebuildstudio.com/nomnom/terms/">Terms</a>
+          </p>
+        </div>
+        <div class="screens">
+          <div class="screen"><img src="/assets/img/nomnom-arena.webp" alt="NomNom arena with creatures, glowing matter and a leaderboard" width="960" height="540" loading="lazy"></div>
+          <div class="screen"><img src="/assets/img/nomnom-home.webp" alt="NomNom home screen with online and practice modes" width="960" height="540" loading="lazy"></div>
+        </div>
+      </article>
+    </section>
+
+    <section class="webs wrap" aria-labelledby="web">
+      <h2 class="section-title" id="web">For businesses, on the web and in your pocket</h2>
+      <p class="section-lead">Software that runs a clinic, a team or a savings group. Tap a screen to see it large; switch to the phone app where there is one.</p>
+
+      <article class="feature biz care" id="care-first" aria-labelledby="care-first-name">
+        <div class="copy">
+          <div class="title">
+            <img class="icon" src="/assets/icons/care-first.png" alt="" width="56" height="56">
+            <div>
+              <h3 id="care-first-name">Care First</h3>
+              <span class="pill">Website</span>
+            </div>
+          </div>
+          <p class="lead">A clinic site patients can book from.</p>
+          <p class="desc">A dental clinic website with online booking, and a content studio the clinic team uses to run it.</p>
+          <ul class="chips">
+            <li>Online booking</li>
+            <li>Content studio</li>
+          </ul>
+          <a class="btn solid" href="https://carefirst.onlinebuildstudio.com/">Visit site <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="browser">
+          <span class="dots" aria-hidden="true"></span>
+          <img src="/assets/img/care-first-home.webp" alt="Care First home page with a consultation button and treatment choices" width="1200" height="750" loading="lazy">
+        </div>
+      </article>
+
+      <article class="gallery biz attendance" id="attendance" aria-labelledby="attendance-name" data-gallery>
+        <div class="g-head">
+          <div class="g-id">
+            <div class="title">
+              <img class="icon" src="/assets/icons/attendance.svg?v=2" alt="" width="56" height="56">
+              <div>
+                <h3 id="attendance-name">Attendance</h3>
+                <span class="pill">Web · iOS · Android</span>
+              </div>
+            </div>
+            <p class="lead">Check in, take leave, send timesheets.</p>
+            <p class="desc">Check in from the office network, ask for leave and send weekly timesheets, with live dashboards and monthly exports for the office. For schools, offices and companies.</p>
+          </div>
+          <div class="g-actions">
+            <div class="g-switch" role="group" aria-label="Attendance screenshots" hidden>
+              <button type="button" aria-pressed="true" aria-controls="attendance-web" data-view="web">Web app <span class="g-n">· 5</span></button>
+              <button type="button" aria-pressed="false" aria-controls="attendance-app" data-view="app">Mobile app <span class="g-n">· 5</span></button>
+            </div>
+            <a class="btn solid" href="https://attendance.onlinebuildstudio.com/">Visit site <span aria-hidden="true">↗</span></a>
           </div>
         </div>
         <div class="g-web" id="attendance-web" data-panel="web">
@@ -207,19 +242,25 @@
         </div>
       </article>
 
-      <article class="gallery" id="fund-circle" aria-labelledby="fund-circle-name" data-gallery>
+      <article class="gallery biz fund" id="fund-circle" aria-labelledby="fund-circle-name" data-gallery>
         <div class="g-head">
           <div class="g-id">
-            <img class="icon" src="/assets/icons/fund-circle.svg" alt="" width="56" height="56">
-            <div>
-              <h3 class="name" id="fund-circle-name">Fund Circle</h3>
-              <p class="desc">A savings group for friends and family: monthly deposits, a rotating collector, and member loans with approvals.</p>
-              <p class="g-meta"><span class="platforms">Web</span><a class="visit" href="https://fund.onlinebuildstudio.com/">Visit site <span aria-hidden="true">↗</span></a></p>
+            <div class="title">
+              <img class="icon" src="/assets/icons/fund-circle.svg" alt="" width="56" height="56">
+              <div>
+                <h3 id="fund-circle-name">Fund Circle</h3>
+                <span class="pill">Web</span>
+              </div>
             </div>
+            <p class="lead">Save together, lend fairly.</p>
+            <p class="desc">A savings group for friends and family: monthly deposits, a rotating collector, and member loans with approvals.</p>
           </div>
-          <div class="g-switch" role="group" aria-label="Fund Circle screenshots" hidden>
-            <button type="button" aria-pressed="true" aria-controls="fund-circle-web" data-view="web">Web app <span class="g-n">· 5</span></button>
-            <button type="button" aria-pressed="false" aria-controls="fund-circle-app" data-view="app">Mobile app <span class="g-n">· 5</span></button>
+          <div class="g-actions">
+            <div class="g-switch" role="group" aria-label="Fund Circle screenshots" hidden>
+              <button type="button" aria-pressed="true" aria-controls="fund-circle-web" data-view="web">Web app <span class="g-n">· 5</span></button>
+              <button type="button" aria-pressed="false" aria-controls="fund-circle-app" data-view="app">Mobile app <span class="g-n">· 5</span></button>
+            </div>
+            <a class="btn solid" href="https://fund.onlinebuildstudio.com/">Visit site <span aria-hidden="true">↗</span></a>
           </div>
         </div>
         <div class="g-web" id="fund-circle-web" data-panel="web">
@@ -247,15 +288,21 @@
         </div>
       </article>
 
-      <article class="gallery" id="dental-management" aria-labelledby="dental-management-name" data-gallery>
+      <article class="gallery biz dental" id="dental-management" aria-labelledby="dental-management-name" data-gallery>
         <div class="g-head">
           <div class="g-id">
-            <img class="icon" src="/assets/icons/dental-management.svg" alt="" width="56" height="56">
-            <div>
-              <h3 class="name" id="dental-management-name">Dental Management</h3>
-              <p class="desc">Scheduling, patient charts, billing, and day-to-day operations for dental clinics.</p>
-              <p class="g-meta"><span class="platforms">Web</span><a class="visit" href="https://dental.onlinebuildstudio.com/">Open app <span aria-hidden="true">↗</span></a></p>
+            <div class="title">
+              <img class="icon" src="/assets/icons/dental-management.svg" alt="" width="56" height="56">
+              <div>
+                <h3 id="dental-management-name">Dental Management</h3>
+                <span class="pill">Web</span>
+              </div>
             </div>
+            <p class="lead">Run the whole clinic day.</p>
+            <p class="desc">Scheduling, patient charts, treatment plans and billing for dental clinics.</p>
+          </div>
+          <div class="g-actions">
+            <a class="btn solid" href="https://dental.onlinebuildstudio.com/">Open app <span aria-hidden="true">↗</span></a>
           </div>
         </div>
         <div class="g-web" id="dental-management-web" data-panel="web">
@@ -276,23 +323,30 @@
 
     </section>
 
-    <section class="hello wrap" aria-labelledby="hello-title">
+    <section class="hello wrap" id="contact" aria-labelledby="hello-title">
       <div class="hello-copy">
+        <p class="eyebrow">Contact</p>
         <h2 id="hello-title">Have something in mind? Say hello.</h2>
         <p>Questions, feedback, or a bug to report: it reaches the person who wrote the code.</p>
-      </div>
-      <div class="hello-card">
-        <p class="label">Email the studio</p>
-        <p class="address">ashish.srtha@gmail.com</p>
-        <div class="actions">
-          <a class="btn solid" href="mailto:ashish.srtha@gmail.com">Write an email <span aria-hidden="true">↗</span></a>
-          <button class="btn" type="button" data-copy="ashish.srtha@gmail.com" hidden>Copy address</button>
-        </div>
-        <ul class="topics">
+        <ul class="chips">
           <li>A new app or website</li>
           <li>Feedback on Vault, Ludo or NomNom</li>
           <li>A bug you found</li>
         </ul>
+      </div>
+      <div class="mailbar">
+        <a class="address" href="mailto:ashish.srtha@gmail.com">ashish.srtha@gmail.com</a>
+        <button class="btn" type="button" data-copy="ashish.srtha@gmail.com" hidden>Copy</button>
+        <a class="btn solid" href="mailto:ashish.srtha@gmail.com">Write an email <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="tiles">
+        <a class="tile" href="https://github.com/reizzonWAN"><b>GitHub <span aria-hidden="true">↗</span></b><span>github.com/reizzonWAN</span></a>
+        <a class="tile" href="https://www.linkedin.com/in/ashish-tha-0b7b62110/"><b>LinkedIn <span aria-hidden="true">↗</span></b><span>in/ashish-tha-0b7b62110</span></a>
+        <div class="tile">
+          <b>Get the apps</b>
+          <p class="store-row"><span>Vault</span><a class="store" href="https://play.google.com/store/apps/details?id=dev.vault.app">Google Play</a></p>
+          <p class="store-row"><span>Ludo</span><a class="store soon" href="#early-access">Early access</a></p>
+        </div>
       </div>
     </section>
   </main>
