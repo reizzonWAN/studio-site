@@ -34,7 +34,7 @@ h1, h2, h3, h4, p { margin: 0; }
 img { display: block; max-width: 100%; height: auto; }
 a { color: inherit; text-decoration: none; }
 a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
-.wrap { width: min(1120px, 100% - 32px); margin-inline: auto; }
+.wrap { width: min(1320px, 100% - clamp(32px, 7vw, 112px)); margin-inline: auto; }
 
 .skip { position: absolute; left: 16px; top: -64px; z-index: 2; padding: 8px 12px; background: var(--card); border: 1px solid var(--line); border-radius: 8px; }
 .skip:focus { top: 12px; }
@@ -150,9 +150,16 @@ a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
 .visit { color: var(--accent); font-weight: 600; }
 
 /* Contact and footer */
-.hello { padding-block: 96px 64px; text-align: center; }
-.hello h2 { font: 400 3rem/1.1 var(--serif); }
-.hello p { max-width: 46ch; margin: 14px auto 26px; color: var(--mute); }
+.hello { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 48px; align-items: center; padding-block: 112px 88px; }
+.hello h2 { font: 400 clamp(2.2rem, 4.5vw, 3.4rem)/1.05 var(--serif); letter-spacing: -0.02em; text-wrap: balance; }
+.hello-copy p { max-width: 42ch; margin-top: 18px; color: var(--mute); font-size: 1.15rem; text-wrap: pretty; }
+.hello-card { padding: 32px; background: var(--card); border: 1px solid var(--line); border-radius: 24px; box-shadow: 0 24px 50px -32px rgb(0 0 0 / 0.3); }
+.hello-card .label { color: var(--mute); font-size: 14px; }
+.hello-card .address { margin: 4px 0 22px; font: 400 clamp(1.3rem, 2.2vw, 1.7rem)/1.25 var(--serif); overflow-wrap: anywhere; }
+.hello-card .actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.hello-card button.btn { background: none; color: inherit; font-family: inherit; cursor: pointer; }
+.topics { display: grid; gap: 8px; margin: 26px 0 0; padding: 20px 0 0; border-top: 1px solid var(--line); color: var(--mute); font-size: 15px; list-style: none; }
+.topics li::before { content: ""; display: inline-block; width: 7px; height: 7px; margin-right: 10px; border-radius: 50%; background: var(--accent); vertical-align: middle; }
 .site-footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; padding-block: 32px 44px; border-top: 1px solid var(--line); color: var(--mute); font-size: 14px; }
 .site-footer ul { display: flex; flex-wrap: wrap; gap: 4px 20px; margin: 0; padding: 0; list-style: none; }
 
@@ -194,10 +201,13 @@ a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
   .web .icon, .web .desc, .web .foot { grid-area: auto; }
   .web .foot { flex-direction: row; align-items: center; }
   .section-title { margin-top: 48px; }
+  .hello { grid-template-columns: minmax(0, 1fr); gap: 28px; padding-block: 72px 56px; }
+  .hello-card { padding: 24px; }
 }
 
 @media (max-width: 560px) {
   .site-header nav { width: 100%; justify-content: space-between; margin-inline: -11px; }
+  .hello-card .actions .btn { flex: 1 1 100%; }
 }
 
 /* Narrowest phones: step buttons use the full width so their labels stay on one line. */
