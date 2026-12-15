@@ -39,8 +39,9 @@ match `PAGES` in `dental-webpage/backend/app/site.py`.
    data only. A website with one screenshot uses an `<article class="feature biz <app>">` card, and one with none an
    `<a class="web">` row.
 4. Set the status in the `.pill` (Live on Google Play, Closed testing, Coming soon). When an app goes live, add its store
-   link to its card and to the contact section's "Get the apps" tile. When Ludo leaves closed testing, replace the
-   `.access` block with a store button.
+   link to its card and to the contact section's "Get the apps" tile. Apps in closed testing get a row in the shared
+   `#early-access` section (`.early-apps`: testing page and store link; every app uses the same tester group) and an
+   "Early access" row in that tile. When an app leaves closed testing, remove its row and point those links at the store.
 5. Add the app's name to the meta description in `<head>`.
 6. After changing `site.css`, bump the `?v=` on its link in `index.html` and `404.html`.
 7. Commit, push, and deploy (below).
