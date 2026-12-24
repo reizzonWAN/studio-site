@@ -88,7 +88,6 @@ a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
 .products small { display: block; color: var(--mute); font-size: 13px; }
 .p-vault { --tint: #e6eedd; }
 .p-ludo { --tint: #dfe9e4; }
-.p-nomnom { --tint: #e7e2f3; }
 .p-lingo { --tint: #fde4ea; }
 .p-care { --tint: #e3edf7; }
 .p-attendance { --tint: #ece7f6; }
@@ -98,7 +97,6 @@ a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
   .products a:hover { filter: brightness(1.15); }
   .p-vault { --tint: #1a2318; }
   .p-ludo { --tint: #16302a; }
-  .p-nomnom { --tint: #1e1835; }
   .p-lingo { --tint: #2e1420; }
   .p-care { --tint: #131d28; }
   .p-attendance { --tint: #1b1729; }
@@ -119,21 +117,15 @@ a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
   background: radial-gradient(120% 90% at 70% 0%, #3d7562, #1f4439 55%, #183229); color: #f7efd9;
   --btn: #f3e4bd; --btn-text: #1d3b32; --pill: #e4bd6f; --pill-text: #2a2008; --ring: #e4bd6f;
 }
-.nomnom {
-  background: radial-gradient(110% 100% at 80% 20%, #36256b, #181033 55%, #0f0c1d); color: #f5efe4;
-  --pill: #ffc53d; --pill-text: #251a02; --ring: #ffc53d;
-}
 .lingo {
   background: linear-gradient(135deg, #b8361f, #a8164a 55%, #6a1fa0); color: #ffffff;
   --btn: #ffffff; --btn-text: #a8164a; --pill: #ffffff; --pill-text: #a8164a; --ring: #ffffff;
 }
 .lingo .fan { --side: 170px; --mid: 190px; --shift: 128px; align-self: center; height: 450px; }
-.stage.nomnom { grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); }
 .ludo .fan, .vault .fan { --side: 170px; --mid: 190px; --shift: 128px; align-self: center; height: 450px; }
 
 @media (prefers-color-scheme: dark) {
   .vault { background: #1a2318; color: #e6efe0; --btn: #b9d8a6; --btn-text: #14210f; --pill: #2d4426; --pill-text: #c8e8b5; --ring: #b9d8a6; }
-  .nomnom { box-shadow: inset 0 0 0 1px rgb(255 255 255 / .08); }
 }
 
 /* Landscape game screens */
@@ -284,7 +276,7 @@ a.tile:hover { border-color: color-mix(in srgb, var(--text) 30%, var(--line)); }
 }
 
 @media (max-width: 860px) {
-  .hero, .stage, .stage.nomnom { grid-template-columns: minmax(0, 1fr); }
+  .hero, .stage { grid-template-columns: minmax(0, 1fr); }
   .hero { padding-block: 20px 48px; }
   .fan { --side: 150px; --mid: 168px; --shift: 92px; height: 390px; }
   .fan .phone { top: 30px; }
